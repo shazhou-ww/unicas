@@ -24,7 +24,7 @@
     "clean": "rimraf --glob dist \"*.tsbuildinfo\" src/admin-bff/ui-assets.generated.ts"
   },
   "dependencies": {
-    "@cloudflare/workers-oauth-provider": "1.2.4",
+    "@cloudflare/workers-oauth-provider": "1.4.0",
     "@modelcontextprotocol/server": "2.4.0",
     "@unicas/admin-protocol": "workspace:*",
     "@unicas/codec": "workspace:*",
@@ -32,14 +32,14 @@
     "@unicas/observability": "workspace:*",
     "@unicas/service": "workspace:*",
     "@unicas/space-protocol": "workspace:*",
-    "agents": "0.32.0",
+    "agents": "0.34.1",
     "aws4fetch": "^1.0.20",
-    "jose": "^6.2.14",
+    "jose": "^6.2.18",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261030.1",
-    "jose": "^6.2.14",
+    "jose": "^6.2.18",
     "miniflare": "5.20260811.1-alpha",
     "typescript": "^5.9.0",
     "vitest": "^5.0.5",
